@@ -1,0 +1,8 @@
+Core PyTorch and ecosystem dependencies
+torch>=2.0.0 torchvision>=0.15.0
+Numerical operations and machine learning utilities
+numpy>=1.20.0 scikit-learn>=1.0.0
+Logging and visualization
+tensorboard>=2.10.0
+Pillow for image processing (often used by torchvision)
+Pillow>=9.0.0
