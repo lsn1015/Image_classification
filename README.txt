@@ -38,7 +38,7 @@ The project demonstrates how to train a generic image classification framework o
 ## 项目结构  
 ## Project Structure
 
-````
+
 
 polymath-classifier/
 ├── data/          # 训练和验证图片 / Training and validation images
@@ -50,7 +50,7 @@ polymath-classifier/
 ├── README.md
 ├── .gitignore
 
-````
+
 
 ---
 
